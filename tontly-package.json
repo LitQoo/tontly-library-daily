@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "starter-daily",
+  "name": "매일 운영 점검",
+  "version": "1.0.0",
+  "kind": "receiver",
+  "description": "정해진 시각에 팀 점검 신호를 만들 수 있습니다.",
+  "tags": [
+    "예약",
+    "운영"
+  ],
+  "license": "CC0-1.0",
+  "compatibility": {
+    "os": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "architectures": [],
+    "minVersion": "0.1.31",
+    "maxVersion": "",
+    "providers": [],
+    "requirements": []
+  },
+  "payload": {
+    "mode": "schedule",
+    "kind": "metric",
+    "title": "팀 점검",
+    "time": "09:00",
+    "timeZone": "Asia/Seoul"
+  }
+}
